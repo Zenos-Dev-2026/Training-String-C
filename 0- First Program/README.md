@@ -1,14 +1,14 @@
-# 👋 Premier Programme – Hello World en C
+# 👋 First Program – Hello World in C
 
-![Langage](https://img.shields.io/badge/Langage-C-blue)
-![Compilateur](https://img.shields.io/badge/Compilateur-GCC-success)
-![Niveau](https://img.shields.io/badge/Niveau-Débutant-lightgrey)
+![Language](https://img.shields.io/badge/Language-C-blue)
+![Compiler](https://img.shields.io/badge/Compiler-GCC-success)
+![Level](https://img.shields.io/badge/Level-Beginner-lightgrey)
 
 ## 📌 Description
 
-Ce projet correspond à mon **premier programme en langage C**.  
-Ceci est un **Hello World**, conçu pour vérifier :
+This project is my **first C program**.  
+It is a **Hello World** made to verify:
 
-- L'installation correcte du compilateur **GCC**.
-- Le fonctionnement correct de l'environnement de développement.
-- La compréhension de la structure minimale d'un programme C.
+- correct installation of the **GCC** compiler.
+- correct functioning of the development environment.
+- understanding of the minimal structure of a C program.
