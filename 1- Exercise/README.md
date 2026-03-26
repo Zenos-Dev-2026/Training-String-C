@@ -1,35 +1,35 @@
-## 🔁 Exercice 1 – Inversion de Chaîne
+## 🔁 Exercise 1 – String Reversal
 
-![Langage](https://img.shields.io/badge/Langage-C-blue)
-![Concept](https://img.shields.io/badge/Concept-Chaînes%20%26%20Pointeurs-success)
-![Niveau](https://img.shields.io/badge/Niveau-Débutant-lightgrey)
-
----
-
-## 📌 Énoncé du Problème
-
-Écrire une **fonction en C** qui **inverse une chaîne de caractères donnée**.
-
-### Exemple :
-    - Entrée : `Hello`
-    - Sortie : `olleH`
+![Language](https://img.shields.io/badge/Language-C-blue)
+![Concept](https://img.shields.io/badge/Concept-Strings%20%26%20Pointers-success)
+![Level](https://img.shields.io/badge/Level-Beginner-lightgrey)
 
 ---
 
-## 🎯 Objectifs d'Apprentissage
+## 📌 Problem Statement
 
-Ce exercice vous permet de :
-- Manipuler les **chaînes de caractères** en C.
-- Comprendre l'utilisation des **tableaux de caractères**.
-- Introduire la logique du **parcours inverse**.
-- Travailler avec les **indices** et/ou les **pointeurs**.
+Write a **C function** that **reverses a given string**.
+
+### Example:
+    - Input: `Hello`
+    - Output: `olleH`
 
 ---
 
-## 🧠 Principe de la Solution
+## 🎯 Learning Objectives
 
-1. Déterminer la longueur de la chaîne.
-2. Parcourir la chaîne de la fin au début.
-3. Inverser les caractères :
-    - soit en utilisant une chaîne temporaire
-    - soit en échangeant les caractères.
+This exercise allows you to:
+- Manipulate **character strings** in C.
+- Understand the use of **character arrays**.
+- Introduce the logic of **reverse traversal**.
+- Work with **indices** and/or **pointers**.
+
+---
+
+## 🧠 Solution Principle
+
+1. Determine the length of the string.
+2. Traverse the string from end to beginning.
+3. Reverse the characters:
+    - either by using a temporary string
+    - or by swapping characters.
