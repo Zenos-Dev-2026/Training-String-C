@@ -1,100 +1,99 @@
-// Inclut la bibliothèque stdio pour (printf/scanf)
+// Includes stdio library for (printf/scanf)
 #include <stdio.h>
 
-// Inclut la bibliothèque string pour les fonctions de manipulation de chaînes (strlen, strcpy, etc...)
+// Includes string library for string manipulation functions (strlen, strcpy, etc...)
 #include <string.h>
 
 // ============================================================================
-// FONCTION : inversion
+// FUNCTION: inversion
 // ============================================================================
-// Objectif : Inverser une chaîne de caractères en place
-// Exemple : "Hello" devient "olleH"
-// Paramètre : (char *chaine) - pointeur vers la chaîne à inverser
+// Objective: Reverse a string of characters in place
+// Example: "Hello" becomes "olleH"
+// Parameter: (char *string) - pointer to the string to reverse
 // ============================================================================
 
-//
 void inversion(char *chaine) {
 
-    // Initialise un index de début au premier caractère
+    // Initialize a start index at the first character
     int debut = 0;
     
-    // Initialise un index de fin au dernier caractère (longueur - 1)
+    // Initialize an end index at the last character (length - 1)
     int fin = strlen(chaine) - 1;
     
-    // Boucle tant que debut < fin (on s'arrête au milieu pour éviter les doublons)
+    // Loop while start < end (stop at the middle to avoid duplicates)
     while (debut < fin) {
-        // Sauvegarde le caractère au début dans une variable temporaire
+        // Save the character at the start in a temporary variable
         char temp = chaine[debut];
         
-        // Copie le caractère à la fin vers la position du début
+        // Copy the character at the end to the start position
         chaine[debut] = chaine[fin];
         
-        // Copie le caractère temporaire (ancien début) vers la position de fin
+        // Copy the temporary character (old start) to the end position
         chaine[fin] = temp;
         
-        // Avance le pointeur de début vers la droite
+        // Move the start pointer to the right
         debut++;
         
-        // Recule le pointeur de fin vers la gauche
+        // Move the end pointer to the left
         fin--;
     }
 
 }
 
 // ============================================================================
-// FONCTION : teste
+// FUNCTION: test
 // ============================================================================
-// Objectif : Fonction de test qui vérifie si l'inversion fonctionne correctement
-// Paramètres : 
-//   - entree : chaîne à inverser
-//   - attendu : résultat attendu après inversion
+// Objective: Test function that verifies if the reversal works correctly
+// Parameters: 
+//   - input: string to reverse
+//   - expected: expected result after reversal
 // ============================================================================
 
 void teste(const char *entree, const char *attendu) 
 {
-    // Crée un tableau pour copier la chaîne d'entrée (sizeof 100 caractères)
+    // Create an array to copy the input string (sizeof 100 characters)
     char copie[100];
     
-    // Copie la chaîne d'entrée dans le tableau copie (strcpy ne peut pas modifier les const char *)
+    // Copy the input string to the copy array (strcpy cannot modify const char *)
     strcpy(copie, entree);
     
-    // Appelle la fonction inverser_chaine sur la copie
+    // Call the inversion function on the copy
     inversion(copie);
     
-    // Vérifie si le résultat correspond au résultat attendu
+    // Check if the result matches the expected result
     if (strcmp(copie, attendu) == 0) {
-        // Affiche un message de succès
+        // Display a success message
         printf("Test OK : \"%s\" → \"%s\"\n", entree, copie);
     } else {
-        // Affiche un message d'erreur avec le résultat obtenu et attendu
-        printf("Test ÉCHOUÉ : \"%s\" → \"%s\" (attendu : \"%s\")\n", entree, copie, attendu);
+        // Display an error message with the obtained and expected result
+        printf("Test FAILED : \"%s\" → \"%s\" (expected: \"%s\")\n", entree, copie, attendu);
     }
 }
 
 // ============================================================================
-// FONCTION PRINCIPALE : main
+// MAIN FUNCTION: main
 // ============================================================================
-// Objectif : Point d'entrée du programme, exécute tous les tests
+// Objective: Entry point of the program, executes all tests
 // ============================================================================
 
 int main() {
 
-    // Test 1 : Inversion d'une chaîne simple "Hello"
+    // Test 1: Reverse a simple string "Hello"
     teste("Hello", "olleH");
     
-    // Test 2 : Inversion d'une chaîne alphabétique "abcd"
+    // Test 2: Reverse an alphabetic string "abcd"
     teste("abcd", "dcba");
     
-    // Test 3 : Inversion d'une chaîne avec un seul caractère "a"
+    // Test 3: Reverse a string with a single character "a"
     teste("a", "a");
     
-    // Test 4 : Inversion d'une chaîne vide ""
+    // Test 4: Reverse an empty string ""
     teste("", "");
     
-    // Test 5 : Inversion d'une chaîne palindrome "12321"
+    // Test 5: Reverse a palindrome string "12321"
     teste("12321", "12321");
 
-    // Retourne 0 pour indiquer une exécution réussie
+    // Return 0 to indicate successful execution
     return 0;
 
 }
